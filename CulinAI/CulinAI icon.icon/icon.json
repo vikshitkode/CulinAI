@@ -1,0 +1,40 @@
+{
+  "fill" : {
+    "linear-gradient" : [
+      "srgb:0.86856,0.63816,1.00000,1.00000",
+      "srgb:0.72853,0.08599,1.00000,1.00000"
+    ]
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "glass" : false,
+          "image-name" : "vecteezy_ai-generated-green-food-restaurant-logo-design-concept_ (1).png",
+          "name" : "vecteezy_ai-generated-green-food-restaurant-logo-design-concept_ (1)",
+          "position" : {
+            "scale" : 0.8,
+            "translation-in-points" : [
+              -25.4921875,
+              44.3359375
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}
